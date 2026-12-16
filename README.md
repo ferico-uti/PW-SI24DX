@@ -1,7 +1,7 @@
 ## Instalasi Node Modules
 
 ```bash
-  cd crud
+  cd crud (jika terminal belum masuk ke dalam folder crud)
   npm i
 ```
 
