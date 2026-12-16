@@ -1,3 +1,9 @@
+## Cloning Project
+
+```bash
+  git clone https://github.com/ferico-uti/PW-SI24DX.git  
+```
+
 ## Instalasi Node Modules
 
 ```bash
